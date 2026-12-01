@@ -13,12 +13,12 @@ index 1b95349..fbfba34 100644
 @@@ -1,6 +1,7 @@
     <!DOCTYPE html>
     <head>
-        <title>自己紹介</title>
+        <title>課題難しいねGithub</title>
         <link rel="stylesheet" href="style.css">
     </head>  
     <body>
-        <h1>石塚公人</h1>
-        <h2>きみとと書いてひろとと読みます。</h2>
+        <h1>みんなが笑って安心して暮らせるやさしい世界。</h1>
+        <h2>子供が泣かない世界を作る。</h2>
     </body>
     </html>
 
