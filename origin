@@ -1,1 +1,6 @@
-
+cd 課題1のフォルダ
+git status
+git remote add origin
+https://github.com/ishizuka4/リポジトリ名.git
+git remote -v
+git push -u origin main
