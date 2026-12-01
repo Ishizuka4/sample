@@ -1,1 +1,10 @@
+git remote add origin 　　URLリモートに origin という名前を付けて登録する
+git remote               -v登録されているリモートを確認する
+git push -u origin main   main を origin に送る（-u：次回から git push だけで送れる）
+git push origin           ブランチ名そのブランチだけ送る
+git push origin -- all　　すべてのブランチを送る
+git push origin -- tags   タグを送る（通常の push では送られない）
+git clone URL             GitHub のリポジトリをコピーして取得する
+git fetch                  変更を取ってくるだけ（取り込まない）
+git pull                  取ってきて、今のブランチに取り込む（fetch ＋ merge）
 
