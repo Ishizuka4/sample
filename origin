@@ -4,3 +4,11 @@ git remote add origin
 https://github.com/ishizuka4/リポジトリ名.git
 git remote -v
 git push -u origin main
+
+branch tag
+
+git push origin --all
+git push origin --tags
+git log --oneline --graph --all
+git branch -a
+
